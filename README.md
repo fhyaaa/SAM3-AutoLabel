@@ -5,7 +5,7 @@
 
 1. python版本，cuda版本基础环境配置。注意，官方仓库建议 `Python 3.12 or higher`, `PyTorch 2.7 or higher`, `CUDA-compatible GPU with CUDA 12.6 or higher`。我的基础环境配置为：
 
-2. ```
+   ```
    (sam3) fhy@fhy-PC:~/codefield/SAM/sam3$ nvcc -V
    nvcc: NVIDIA (R) Cuda compiler driver
    Copyright (c) 2005-2024 NVIDIA Corporation
@@ -14,18 +14,6 @@
    Build cuda_12.6.r12.6/compiler.35059454_0
    (sam3) fhy@fhy-PC:~/codefield/SAM/sam3$ python --version
    Python 3.12.12
-   (sam3) fhy@fhy-PC:~/codefield/SAM/sam3$ python ~/codefield/test/test_env.py 
-   CUDA版本: 12.6
-   Pytorch版本: 2.7.0+cu126
-   cudnn版本: 90501
-   显卡是否可用: 可用
-   显卡数量: 1
-   是否支持BF16数字格式: 支持
-   当前显卡型号: NVIDIA GeForce RTX 3060
-   当前显卡的CUDA算力: (8, 6)
-   当前显卡的总显存: 11.6572265625 GB
-   是否支持TensorCore: 支持
-   当前显卡的显存使用率: 0.0 %
    ```
 
 3. pip 安装的库
